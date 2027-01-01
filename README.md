@@ -1,137 +1,130 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Abhijit+Sarkar;Data+Engineer+%7C+Microsoft+Fabric+Architect;Building+Real-Time+Data+Pipelines;Medallion+Architecture+%7C+PySpark+%7C+Direct+Lake" alt="Typing SVG" />
+# Abhijit Sarkar
 
-<br/>
+### Data Engineer · Microsoft Fabric · PySpark · Direct Lake · Power BI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bi--crafter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bi-crafter)
-[![GitHub](https://img.shields.io/badge/GitHub-bi--crafter-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bi-crafter)
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Engineer-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white)](#)
+**I turn raw, multi-source data into reliable pipelines and decision-ready analytics.**
 
-</div>
-
----
-
-## 🚀 About Me
-
-I build **production-grade data infrastructure** that turns raw, messy operational data into reliable, real-time business intelligence.
-
-Specialising in **Microsoft Fabric**, **PySpark**, **Direct Lake**, and **Power BI**, I architect end-to-end pipelines — from live multi-source API ingestion all the way to executive C-suite command centers — using the **Medallion (Bronze → Silver → Gold)** pattern to enforce data quality and sub-second query performance at every layer.
-
-```python
-abhijit = {
-    "role"         : "Data Engineer / Microsoft Fabric Architect",
-    "stack"        : ["Microsoft Fabric", "PySpark", "Python", "SQL", "Power BI", "Delta Lake", "Direct Lake"],
-    "architecture" : ["Medallion (Bronze→Silver→Gold)", "Star Schema", "Direct Lake", "Data Quality Engine"],
-    "domains"      : ["Renewable Energy & Sustainability", "Fintech", "Aviation", "Healthcare"],
-    "open_to"      : ["Data Engineer", "Fabric Analytics Engineer", "Remote / Hybrid"],
-}
-```
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| Layer | Tools |
-|---|---|
-| **Lakehouse & Orchestration** | ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat&logo=microsoft&logoColor=white) ![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat&logo=microsoft-azure&logoColor=white) |
-| **Processing** | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) |
-| **Storage & Delta Engine** | ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD8?style=flat&logo=databricks&logoColor=white) ![Azure Data Lake](https://img.shields.io/badge/ADLS%20Gen2-0078D4?style=flat&logo=microsoft-azure&logoColor=white) |
-| **Analytics & BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Direct Lake](https://img.shields.io/badge/Direct%20Lake-0078D4?style=flat&logo=microsoft&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black) |
-| **Governance & Control** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![PySpark DQ](https://img.shields.io/badge/PySpark--DQ-22C55E?style=flat&logo=apachespark&logoColor=white) |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bi-crafter)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://bicrafter-portfolio.vercel.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wokabhijit@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-Data_Engineering-2EA44F?style=for-the-badge)](https://github.com/bi-crafter#lets-connect)
 
 </div>
 
 ---
 
-## 🏗️ Featured Projects
+## About
 
-### ⚡ Global Renewable Energy & Grid Decarbonization Command Center
-> *Enterprise end-to-end data engineering platform & Direct Lake Power BI command center on Microsoft Fabric*
+I'm a data engineer with **7+ years of professional experience** across analytics and mobile engineering, now focused on building end-to-end data platforms on **Microsoft Fabric**.
 
-- 🌐 Ingests **774.8 TWh global generation & real-time grid carbon intensity** from 5 live REST APIs (Electricity Maps, Ember Climate, NASA POWER, Open-Meteo, World Bank)
-- 🏛️ Full **Medallion Architecture (Bronze → Silver → Gold)** with PySpark UTC normalization and window deduplication
-- 🛡️ Automated **PySpark Data Quality Engine** verifying null constraints and range anomalies, logging results to `dq_results` (99.8% pass rate)
-- ⚡ **Direct Lake Semantic Model** with 26 master DAX measures powering dynamic What-If scenario modeling (+5% to +30% target expansion)
-- 📊 7-page dark glassmorphism C-suite Power BI Command Center report built with a custom JSON design system
+My work covers the full analytics lifecycle: ingesting data from live APIs, landing raw data in Delta Lake, enforcing quality through a **Medallion (Bronze → Silver → Gold)** architecture, and modeling it into **Direct Lake** semantic models that power executive-ready Power BI reports.
 
-[![Repo](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bi-crafter/Global-Electricity-Generation-Telemetry)
+I care about pipelines that are **reliable, observable, and easy to operate** — not just dashboards that look good in a demo. I'm currently preparing for **DP-600: Fabric Analytics Engineer Associate**.
+
+> **Open to:** Data Engineer, Fabric Analytics Engineer, and Analytics Engineer roles — Remote or Hybrid, India.
 
 ---
 
-### ✈️ CCU Airport Intelligence Platform
-> *Real-time flight operations analytics using Microsoft Fabric*
+## Experience
 
-- 🔄 Ingests **50K+ flight records/day** from 5 live APIs (OpenSky, Aviationstack, METAR, TomTom, FlightAware)
-- ⚡ Reduced data latency from **4 hours → 8 minutes** using PySpark streaming on Fabric
-- 🏛️ Full **Medallion Architecture** (Bronze → Silver → Gold) with Delta Lake
-- 📊 3 real-time Power BI dashboards serving operations, safety, and congestion teams
+| Role | Company / Client | Period |
+| :--- | :--- | :--- |
+| **Power BI / Analytics Engineer** | UnoTasker Private Limited | Jan 2026 – Jun 2026 |
+| **Power BI Developer** | Centreax Technologies · Client: UNO Digital Bank | Feb 2025 – Dec 2025 |
+| **Data Analyst** | Solace Infotech · Client: Tata Digital | Jan 2024 – Jan 2025 |
 
-[![Repo](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bi-crafter/ccu-airport-intelligence-platform)
-
----
-
-### 🏦 UNO Digital Bank — KYC Compliance Pipeline
-> *End-to-end compliance data pipeline for a digital banking platform*
-
-- ⚡ Reduced compliance reporting cycle from **4 hours → under 5 minutes**
-- 🔍 Automated **data quality checks** catching 99.2% of malformed records before Silver layer
-- 🔐 Integrated real-time video KYC API + JWT auth pipeline into unified audit trail
-- 📦 Full Medallion pipeline with automated SLA alerting
-
-[![Repo](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bi-crafter/uno-bank-kyc-pipeline)
+*Earlier career: Mobile Engineering (Flutter) · 2018–2023*
 
 ---
 
-### 🏥 Healthcare Clinical Trial Analytics
-> *Power BI + SQL analytics platform for clinical trial performance*
+## Tech Stack
 
-- 📊 Multi-page Power BI report with advanced DAX (time intelligence, RLS, iterators)
-- 🗄️ Star schema data model with 5 fact tables and 8 dimension tables
-- 🧬 Drug efficacy, patient survival rates, and country-wise trial distribution
-
-[![Repo](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bi-crafter)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=bi-crafter&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bi-crafter&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-</div>
+| Layer | Tools & Technologies |
+| :--- | :--- |
+| **Lakehouse & orchestration** | ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square&logo=databricks&logoColor=white) ![ADLS Gen2](https://img.shields.io/badge/ADLS_Gen2-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) |
+| **Processing & languages** | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| **Modeling & analytics** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Direct Lake](https://img.shields.io/badge/Direct_Lake-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Star Schema](https://img.shields.io/badge/Star_Schema-1F6FEB?style=flat-square&logoColor=white) |
+| **Quality & delivery** | ![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-1F6FEB?style=flat-square&logoColor=white) ![Data Quality](https://img.shields.io/badge/Data_Quality-2EA44F?style=flat-square&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 ---
 
-## 🏅 Certifications
+## Selected Work
+
+### Global Renewable Energy & Grid Decarbonization Command Center
+
+**Microsoft Fabric · PySpark · Delta Lake · Direct Lake · Power BI**
+
+<a href="https://github.com/bi-crafter/Global-Electricity-Generation-Telemetry">
+  <img src="https://raw.githubusercontent.com/bi-crafter/Global-Electricity-Generation-Telemetry/main/docs/images/page1_executive_command_center.png" alt="Executive overview of the Global Renewable Energy Command Center in Power BI" width="100%" />
+</a>
+
+An end-to-end Microsoft Fabric platform that unifies **774.8 TWh of global generation data** and real-time grid carbon intensity from **five live APIs** into a Direct Lake analytics model.
+
+- **Ingestion & orchestration:** Parameterized Fabric pipelines pull from Electricity Maps, Ember Climate, NASA POWER, Open-Meteo, and the World Bank.
+- **Medallion pipeline:** PySpark handles schema enforcement, UTC normalization, unit conversion, and window-based deduplication across Bronze → Silver → Gold.
+- **Quality & modeling:** Automated quality checks log results to a `dq_results` audit table (**99.8% pass rate**); Gold is modeled as a star schema for Direct Lake.
+- **Decision support:** 26 DAX measures power What-If scenario modeling (+5% to +30% target expansion) across a 7-page executive Power BI report.
+
+**[View the repository →](https://github.com/bi-crafter/Global-Electricity-Generation-Telemetry)**
+
+---
+
+### More Projects
+
+**CCU Airport Intelligence Platform**  
+`Microsoft Fabric` · `PySpark Streaming` · `Delta Lake` · `Power BI`  
+Real-time operations analytics ingesting **50K+ flight records/day** from 5 live APIs. Reduced reporting latency from **4 hours to 8 minutes** and delivered 3 operational dashboards. *Repository not public — walkthrough available on request.*
+
+**UNO Digital Bank — KYC Compliance Pipeline**  
+`Microsoft Fabric` · `PySpark` · `Delta Lake` · `JWT / REST APIs`  
+Automated KYC compliance reporting from **4 hours to under 5 minutes**, with quality checks catching **99.2% of malformed records** before the Silver layer and an end-to-end audit trail. *Client project — case study available on request.*
+
+**Oncology & Clinical Analytics**  
+`Power BI` · `SQL` · `DAX` · `Star Schema`  
+Multi-page clinical analytics covering drug efficacy, survival rates, treatment response, and country-level distribution, with time intelligence and row-level security.  
+**[View the dashboard repository →](https://github.com/bi-crafter/oncology-dashboard)**
+
+**Retail CRM & Data Warehouse**  
+`Python` · `MySQL` · `Power BI` · `Star Schema`  
+End-to-end retail analytics warehouse with staging ETL, dimensional modeling, and executive dashboards for sales, customer 360, and loyalty.  
+**[View the repository →](https://github.com/bi-crafter/crm-analytics)**
+
+**More on GitHub:** [All repositories →](https://github.com/bi-crafter?tab=repositories) · [Portfolio →](https://bicrafter-portfolio.vercel.app)
+
+---
+
+## Certifications
 
 | Certification | Issuer | Status |
-|---|---|---|
-| DP-600 Fabric Analytics Engineer | Microsoft | 🔄 In Progress |
-| HackerRank SQL | HackerRank | ✅ Certified Apr 2026 |
-| Data Fundamentals | IBM | ✅ Certified Apr 2026 |
-| Delta Lake in Microsoft Fabric | Microsoft Learn | ✅ Completed |
+| :--- | :--- | :--- |
+| **DP-600 — Fabric Analytics Engineer Associate** | Microsoft | In progress |
+| **Delta Lake in Microsoft Fabric** | Microsoft Learn | Completed |
+| **HackerRank SQL** | HackerRank | Certified · Apr 2026 |
+| **Data Fundamentals** | IBM | Certified · Apr 2026 |
 
 ---
 
-## 📫 Let's Connect
+## GitHub Activity
 
 <div align="center">
 
-I'm actively looking for **Data Engineer / Analytics Engineer / Fabric Architect** roles — **Remote or Hybrid, India**.
-
-If you're building a data platform and need someone who has shipped real pipelines in production, let's talk.
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bi-crafter)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bi-crafter&theme=github" alt="Abhijit's GitHub profile summary: contributions, public repositories, and contribution timeline" width="100%" />
 
 </div>
 
 ---
 
+## Let's Connect
+
+I'm actively looking for **Data Engineer**, **Fabric Analytics Engineer**, and **Analytics Engineer** opportunities — **Remote or Hybrid, India**. If you're building a Fabric or lakehouse platform and need someone who can own it end to end, let's talk.
+
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=bi-crafter&color=0EA5E9&style=flat-square&label=Profile+Views" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bi-crafter)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wokabhijit@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://bicrafter-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bi-crafter)
+
 </div>
